@@ -3,7 +3,6 @@
 #include <string>
 using namespace std;
 
-// Stack (array, LIFO): recent inspection results, used for undo
 const int STACK_SIZE = 5;
 
 struct Result {
@@ -27,7 +26,6 @@ int stackSize() {
     return top + 1;
 }
 
-// when the stack is full, the oldest result is dropped to make room
 void push(Result r) {
     if (isStackFull()) {
         cout << "Results stack is full. The oldest result (Record " << stackArr[0].recordId

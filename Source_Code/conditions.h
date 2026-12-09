@@ -3,26 +3,24 @@
 #include <string>
 using namespace std;
 
-// Singly linked list: equipment condition records, kept in inspection order
 const int MAX_RECORDS = 10;
 
 struct Record {
     int recordId;
     int equipmentId;
-    string condition;   // Good, Fair, Damaged
+    string condition;
     string inspector;
     Record* next;
 };
 
 Record* head = NULL;
 int recordCount = 0;
-int nextRecordId = 1;   // record IDs are never reused
+int nextRecordId = 1;
 
 bool isListFull() {
     return recordCount == MAX_RECORDS;
 }
 
-// adds a new record at the end of the list
 Record* insertRecord(int equipmentId, string condition, string inspector) {
     if (isListFull()) {
         cout << "Record list is full (" << MAX_RECORDS << " records).\n";
@@ -60,7 +58,7 @@ Record* findRecord(int recordId) {
 bool deleteRecord(int recordId) {
     if (head == NULL)
         return false;
-    if (head->recordId == recordId) {      // delete the first node
+    if (head->recordId == recordId) {
         Record* temp = head;
         head = head->next;
         delete temp;
@@ -92,7 +90,6 @@ void printRecord(Record* r) {
          << r->condition << " | Inspector: " << r->inspector << "\n";
 }
 
-// shows all records of one equipment item and returns how many were found
 int searchRecords(int equipmentId) {
     int found = 0;
     for (Record* current = head; current != NULL; current = current->next) {

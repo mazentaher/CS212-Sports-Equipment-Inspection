@@ -4,7 +4,6 @@
 #include "conditions.h"
 using namespace std;
 
-// copies the record pointers from the list into an array
 int listToArray(Record* arr[]) {
     int n = 0;
     for (Record* current = head; current != NULL; current = current->next) {
@@ -14,8 +13,6 @@ int listToArray(Record* arr[]) {
     return n;
 }
 
-// insertion sort by condition (A to Z: Damaged, Fair, Good)
-// uses ">" so records with the same condition keep their inspection order
 void insertionSort(Record* arr[], int n) {
     for (int i = 1; i < n; i++) {
         Record* key = arr[i];
@@ -28,7 +25,6 @@ void insertionSort(Record* arr[], int n) {
     }
 }
 
-// binary search for a condition on the sorted array; prints every step
 int binarySearch(Record* arr[], int n, string condition) {
     int low = 0, high = n - 1, step = 1;
     while (low <= high) {
@@ -46,7 +42,6 @@ int binarySearch(Record* arr[], int n, string condition) {
     return -1;
 }
 
-// from one match, moves left to the first match and shows every match
 int showAllMatches(Record* arr[], int n, int index, string condition) {
     while (index > 0 && arr[index - 1]->condition == condition)
         index--;

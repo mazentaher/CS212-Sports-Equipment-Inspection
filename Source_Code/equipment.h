@@ -3,12 +3,11 @@
 #include <string>
 using namespace std;
 
-// Binary search tree: equipment lookup, key = equipment ID
 struct Equipment {
     int id;
     string name;
     string type;
-    string status;   // Available, Waiting, Inspected
+    string status;
     Equipment* left;
     Equipment* right;
 };
@@ -58,17 +57,17 @@ Equipment* delNode(Equipment* node, int id) {
     } else if (id > node->id) {
         node->right = delNode(node->right, id);
     } else {
-        if (node->left == NULL) {            // leaf or only a right child
+        if (node->left == NULL) {
             Equipment* temp = node->right;
             delete node;
             return temp;
         }
-        if (node->right == NULL) {           // only a left child
+        if (node->right == NULL) {
             Equipment* temp = node->left;
             delete node;
             return temp;
         }
-        Equipment* succ = getSuccessor(node); // two children: copy the successor, then delete it
+        Equipment* succ = getSuccessor(node);
         node->id = succ->id;
         node->name = succ->name;
         node->type = succ->type;
@@ -108,7 +107,6 @@ int countEquipment(Equipment* node) {
     return 1 + countEquipment(node->left) + countEquipment(node->right);
 }
 
-// counts the equipment that has this status
 int countStatus(Equipment* node, string status) {
     if (node == NULL)
         return 0;

@@ -7,9 +7,7 @@
 #include "sortsearch.h"
 using namespace std;
 
-bool inputEnded = false;   // becomes true at end of input (EOF)
-
-// ---------- input helpers ----------
+bool inputEnded = false;
 
 bool readLine(string& line) {
     if (inputEnded || !getline(cin, line)) {
@@ -28,7 +26,6 @@ string trim(string s) {
     return s.substr(first, last - first + 1);
 }
 
-// the whole line must be one whole number (up to 9 digits)
 int readNumber() {
     string line;
     while (readLine(line)) {
@@ -54,7 +51,6 @@ int readId() {
     return id;
 }
 
-// one word, letters only, saved as "Football" (first letter capital)
 string readWord() {
     string line;
     while (readLine(line)) {
@@ -94,8 +90,6 @@ string readCondition() {
     }
     return c;
 }
-
-// ---------- equipment (BST) ----------
 
 void addEquipment() {
     cout << "Enter equipment ID: ";
@@ -203,8 +197,6 @@ void showTraversals() {
     cout << "\n";
 }
 
-// ---------- inspection queue ----------
-
 void sendForInspection() {
     cout << "Enter equipment ID: ";
     int id = readId();
@@ -263,8 +255,6 @@ void showFront() {
     printEquipment(searchEquipment(root, id));
 }
 
-// ---------- condition records (linked list) ----------
-
 void showRecordsOf() {
     if (head == NULL) {
         cout << "No condition records yet.\n";
@@ -306,8 +296,6 @@ void removeRecord() {
     }
 }
 
-// ---------- recent results (stack) ----------
-
 void showLatest() {
     if (isStackEmpty()) {
         cout << "No recent inspection results.\n";
@@ -344,8 +332,6 @@ void undoInspection() {
     cout << "Undo done: record " << r.recordId << " removed, equipment " << r.equipmentId
          << " is back in the queue (Waiting).\n";
 }
-
-// ---------- sort and search ----------
 
 void sortRecords() {
     if (head == NULL) {

@@ -2,7 +2,6 @@
 #include <iostream>
 using namespace std;
 
-// Circular queue (array, FIFO): equipment IDs waiting for inspection
 const int QUEUE_SIZE = 5;
 
 int queueArr[QUEUE_SIZE];
