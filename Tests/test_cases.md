@@ -3,7 +3,7 @@
 Each test is a menu input file. Run it from the project folder, for example:
 
 ```
-outd\Debug\SportsEquipmentInspection.exe < Tests	est1_bst_input.txt > Tests	est1_bst_output.txt
+out\x64\Debug\SportsEquipmentInspection.exe < Tests\test1_bst_input.txt > Tests\test1_bst_output.txt
 ```
 
 Every Actual Result below was checked against the saved `_output.txt` file.
