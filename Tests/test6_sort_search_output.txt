@@ -1,0 +1,926 @@
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: No condition records yet.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: No condition records yet.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Enter name (one word, e.g. Football): Enter sport/type (one word, e.g. Soccer): Equipment 1 added. Status: Available
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Enter name (one word, e.g. Football): Enter sport/type (one word, e.g. Soccer): Equipment 2 added. Status: Available
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Enter name (one word, e.g. Football): Enter sport/type (one word, e.g. Soccer): Equipment 3 added. Status: Available
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Enter name (one word, e.g. Football): Enter sport/type (one word, e.g. Soccer): Equipment 4 added. Status: Available
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Enter name (one word, e.g. Football): Enter sport/type (one word, e.g. Soccer): Equipment 5 added. Status: Available
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Equipment 1 sent for inspection. Position: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Inspecting equipment 1 (Ball)
+Condition (Good/Fair/Damaged): Inspector name (one word): Record 1 saved: equipment 1 is Good.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Records sorted by condition (Insertion Sort):
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition to find (Good/Fair/Damaged): Binary search for Good:
+  Step 1: low=0 high=0 mid=0 (Good)
+Records with condition Good:
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+Found: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition to find (Good/Fair/Damaged): Binary search for Fair:
+  Step 1: low=0 high=0 mid=0 (Good)
+No records with condition Fair.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Equipment 2 sent for inspection. Position: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Inspecting equipment 2 (Racket)
+Condition (Good/Fair/Damaged): Inspector name (one word): Record 2 saved: equipment 2 is Damaged.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Equipment 3 sent for inspection. Position: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Inspecting equipment 3 (Bat)
+Condition (Good/Fair/Damaged): Inspector name (one word): Record 3 saved: equipment 3 is Good.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Equipment 4 sent for inspection. Position: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Inspecting equipment 4 (Net)
+Condition (Good/Fair/Damaged): Inspector name (one word): Record 4 saved: equipment 4 is Damaged.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Equipment 5 sent for inspection. Position: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Inspecting equipment 5 (Helmet)
+Condition (Good/Fair/Damaged): Inspector name (one word): Record 5 saved: equipment 5 is Good.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition records (inspection order):
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+  Record 2 | Equipment 2 | Damaged | Inspector: Omar
+  Record 3 | Equipment 3 | Good | Inspector: Sara
+  Record 4 | Equipment 4 | Damaged | Inspector: Mona
+  Record 5 | Equipment 5 | Good | Inspector: Ali
+Count: 5 / 10
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Records sorted by condition (Insertion Sort):
+  Record 2 | Equipment 2 | Damaged | Inspector: Omar
+  Record 4 | Equipment 4 | Damaged | Inspector: Mona
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+  Record 3 | Equipment 3 | Good | Inspector: Sara
+  Record 5 | Equipment 5 | Good | Inspector: Ali
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition to find (Good/Fair/Damaged): Binary search for Damaged:
+  Step 1: low=0 high=4 mid=2 (Good)
+  Step 2: low=0 high=1 mid=0 (Damaged)
+Records with condition Damaged:
+  Record 2 | Equipment 2 | Damaged | Inspector: Omar
+  Record 4 | Equipment 4 | Damaged | Inspector: Mona
+Found: 2
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition to find (Good/Fair/Damaged): Binary search for Good:
+  Step 1: low=0 high=4 mid=2 (Good)
+Records with condition Good:
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+  Record 3 | Equipment 3 | Good | Inspector: Sara
+  Record 5 | Equipment 5 | Good | Inspector: Ali
+Found: 3
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition to find (Good/Fair/Damaged): Binary search for Fair:
+  Step 1: low=0 high=4 mid=2 (Good)
+  Step 2: low=0 high=1 mid=0 (Damaged)
+  Step 3: low=1 high=1 mid=1 (Damaged)
+No records with condition Fair.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Enter equipment ID: Equipment 1 sent for inspection. Position: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Inspecting equipment 1 (Ball)
+Condition (Good/Fair/Damaged): Inspector name (one word): Results stack is full. The oldest result (Record 1) was dropped.
+Record 6 saved: equipment 1 is Fair.
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition to find (Good/Fair/Damaged): Binary search for Fair:
+  Step 1: low=0 high=5 mid=2 (Fair)
+Records with condition Fair:
+  Record 6 | Equipment 1 | Fair | Inspector: Omar
+Found: 1
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Records sorted by condition (Insertion Sort):
+  Record 2 | Equipment 2 | Damaged | Inspector: Omar
+  Record 4 | Equipment 4 | Damaged | Inspector: Mona
+  Record 6 | Equipment 1 | Fair | Inspector: Omar
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+  Record 3 | Equipment 3 | Good | Inspector: Sara
+  Record 5 | Equipment 5 | Good | Inspector: Ali
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Condition records (inspection order):
+  Record 1 | Equipment 1 | Good | Inspector: Ali
+  Record 2 | Equipment 2 | Damaged | Inspector: Omar
+  Record 3 | Equipment 3 | Good | Inspector: Sara
+  Record 4 | Equipment 4 | Damaged | Inspector: Mona
+  Record 5 | Equipment 5 | Good | Inspector: Ali
+  Record 6 | Equipment 1 | Fair | Inspector: Omar
+Count: 6 / 10
+
+===== Sports Equipment Inspection System =====
+--- Equipment (BST) ---
+ 1. Add equipment
+ 2. Search equipment by ID
+ 3. Update equipment name/type
+ 4. Delete equipment
+ 5. Show all equipment (sorted by ID)
+ 6. Show inorder / preorder / postorder
+--- Inspection Queue ---
+ 7. Send equipment for inspection
+ 8. Inspect next equipment
+ 9. Show next in line
+10. Show inspection queue
+--- Condition Records (Linked List) ---
+11. Show all condition records
+12. Show records of one equipment
+13. Delete a condition record
+--- Recent Results (Stack) ---
+14. Show recent results
+15. Show latest result
+16. Undo last inspection
+--- Sort and Search ---
+17. Sort records by condition
+18. Search records by condition
+19. Summary
+ 0. Exit
+Enter your choice: Goodbye!

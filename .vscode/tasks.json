@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Create output folder",
+            "type": "process",
+            "command": "cmd",
+            "args": ["/c", "if not exist out\\vscode mkdir out\\vscode"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "presentation": { "reveal": "silent" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build project",
+            "type": "process",
+            "command": "g++",
+            "args": [
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "Source_Code/main.cpp",
+                "-o",
+                "out/vscode/SportsEquipmentInspection.exe"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Create output folder",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Run project",
+            "type": "process",
+            "command": "${workspaceFolder}/out/vscode/SportsEquipmentInspection.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Build project",
+            "group": { "kind": "test", "isDefault": true },
+            "presentation": { "focus": true, "panel": "dedicated" },
+            "problemMatcher": []
+        }
+    ]
+}
