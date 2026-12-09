@@ -1,6 +1,6 @@
 # Sports Equipment Inspection System
 
-CS212 - Data Structures, Final Project (Project Idea 140), Team [TEAM NUMBER]
+CS212 - Data Structures, Final Project (Project Idea 140), Team 140
 
 The equipment officer of a sports club or a university gym uses this console program to keep track of the equipment, send equipment for inspection, save the condition found and undo a wrong inspection.
 
@@ -17,8 +17,12 @@ Sorting and searching: Insertion Sort sorts the condition records by condition, 
 
 | Name | University ID | Section | Part |
 |---|---|---|---|
-| [NAME] (Team Leader) | [ID] | [SECTION] | [PART] |
-| [NAME] | [ID] | [SECTION] | [PART] |
+| Mazen Taher Mohamed Ibrahim Elsayed Aboelnasr | 200081711 | E1 | Queue (`inspectqueue.h`) |
+| RAJAA S. A. ABUSHAABAN | 200087078 | E1 | Linked list (`conditions.h`) |
+| Mariam Mohamed Yassin Rabaa | 200087962 | E2 | Stack (`results.h`) |
+| Sarah Sayed Mohamed Abdel-Naby Abdel Fattah Taha | 200086624 | E2 | Sorting and searching (`sortsearch.h`), documentation |
+| Esraa Saber Abdelbary Ali | 200083263 | E1 | BST (`equipment.h`) |
+| Abdelrahman Mohamed Hamdy Mohamed | 200065724 | E2 | Testing |
 
 ## Files
 
